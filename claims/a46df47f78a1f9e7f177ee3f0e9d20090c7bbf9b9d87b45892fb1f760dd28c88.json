@@ -1,0 +1,22 @@
+{
+  "schema": "crc.claimfile.v0",
+  "claim_id": "sha256:a46df47f78a1f9e7f177ee3f0e9d20090c7bbf9b9d87b45892fb1f760dd28c88",
+  "claim_preimage": {
+    "schema": "crc.claim.v0",
+    "profile_id": "invinoveritas.review",
+    "policy_version": "invinoveritas.review.v22",
+    "artifact_hash": "4f19a7627c7c5a32a6236c4ec531b92bd0691492a8e802456391fbc44a2c3de7",
+    "artifact_type": "review_verdict",
+    "claim_body": "approve_with_concerns",
+    "source_class": "agent_reported",
+    "verifier_profile": "attestation/invinoveritas",
+    "as_of": "2026-12-11T16:00:47Z",
+    "claimant": 54848
+  },
+  "lift": {
+    "rule": "lift.v0",
+    "source_id": "invinoveritas-ledger",
+    "entry": 552
+  },
+  "source_url": "https://api.babyblueviper.com/ledger/552"
+}
